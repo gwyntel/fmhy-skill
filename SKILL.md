@@ -4,6 +4,8 @@ description: Find vetted free media sources using the FMHY catalogue. Ships an o
 trigger: user requests free or pirated media (movies, TV, anime, music, books, manga, comics, audiobooks, games, ROMs, software, apps, courses) or asks where to find/watch/download something.
 ---
 
+> **MANAGED:** gwyntel/fmhy-skill is MANAGED and must be pull requested to make changes or updates. Do not edit in place on an agent host; PR this repo so the distro pin bump updates every agent.
+
 # FMHY Source Discovery
 
 ## Agent and path portability
